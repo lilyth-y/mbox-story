@@ -92,7 +92,9 @@
 
 .story-deck .slide[data-slide="how"] .display,
 .story-deck .slide[data-slide="points"] .display,
-.story-deck .slide[data-slide="who"] .display {
+.story-deck .slide[data-slide="who"] .display,
+.story-deck .slide[data-slide="why"] .display,
+.story-deck .slide[data-slide="return"] .display {
   font-size: clamp(1.85rem, 3.8vw, 3.1rem);
 }
 
@@ -114,7 +116,25 @@
   background: rgba(107, 143, 85, 0.08);
 }
 
-.manifesto {
+.verse {
+  margin-top: 1.6rem;
+  max-width: 34rem;
+  display: grid;
+  gap: 1.05rem;
+}
+
+.verse p {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  line-height: 1.55;
+  word-break: keep-all;
+  color: var(--ink);
+}
+
+.verse p em {
+  font-style: normal;
+  color: var(--persimmon);
+}
   max-width: 38rem;
   border: 0;
   padding: 0;
