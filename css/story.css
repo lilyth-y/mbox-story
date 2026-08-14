@@ -40,8 +40,8 @@
   height: auto;
   max-height: 58vh;
   object-fit: cover;
-  border: 1px solid rgba(230, 180, 34, 0.28);
-  background: #0a0c08;
+  border: 1px solid rgba(20, 22, 15, 0.12);
+  background: var(--ivory-2);
 }
 
 .shot figcaption {
@@ -49,7 +49,7 @@
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--ivory-dim);
+  color: var(--muted);
 }
 
 .sku .shot {
@@ -73,13 +73,13 @@
   width: 100%;
   height: 7.2rem;
   object-fit: cover;
-  border: 1px solid rgba(243, 239, 226, 0.12);
+  border: 1px solid rgba(20, 22, 15, 0.1);
 }
 
 .gate-still {
   width: min(42vw, 22rem);
   margin: 1.4rem auto 0;
-  border: 1px solid rgba(230, 180, 34, 0.28);
+  border: 1px solid rgba(20, 22, 15, 0.12);
 }
 
 .gate-still img {
@@ -125,7 +125,7 @@
   font-size: clamp(1.45rem, 3.2vw, 2.15rem);
   line-height: 1.45;
   margin-bottom: 1.15rem;
-  color: var(--ivory);
+  color: var(--ink);
 }
 
 .manifesto em {
@@ -143,8 +143,8 @@
 
 .compare article {
   padding: 1.3rem 1.35rem 1.4rem;
-  background: rgba(243, 239, 226, 0.04);
-  border-top: 2px solid rgba(243, 239, 226, 0.22);
+  background: rgba(20, 22, 15, 0.035);
+  border-top: 2px solid rgba(20, 22, 15, 0.14);
 }
 
 .compare article.ours {
@@ -162,7 +162,7 @@
   list-style: none;
   display: grid;
   gap: 0.55rem;
-  color: var(--ivory-dim);
+  color: var(--muted);
   font-size: 1rem;
   line-height: 1.45;
 }
@@ -183,11 +183,11 @@
 .diff-grid article,
 .sku-grid article {
   padding: 1.1rem 1.2rem 1.2rem;
-  background: rgba(243, 239, 226, 0.04);
+  background: rgba(20, 22, 15, 0.035);
 }
 
 .diff-grid article { border-top: 2px solid var(--matcha); }
-.diff-grid article:nth-child(1) { border-top-color: var(--ivory-dim); }
+.diff-grid article:nth-child(1) { border-top-color: var(--muted); }
 .diff-grid article:nth-child(2) { border-top-color: var(--persimmon); }
 .diff-grid article:nth-child(3) { border-top-color: var(--saffron); }
 .diff-grid article:nth-child(4) { border-top-color: var(--moss); }
@@ -203,7 +203,7 @@
 .diff-grid p,
 .sku-grid p,
 .point-grid p {
-  color: var(--ivory-dim);
+  color: var(--muted);
   font-size: 0.95rem;
   line-height: 1.5;
 }
@@ -219,7 +219,7 @@
   gap: 0.85rem;
   align-items: start;
   padding: 0.55rem 0;
-  border-bottom: 1px solid rgba(243, 239, 226, 0.08);
+  border-bottom: 1px solid rgba(20, 22, 15, 0.1);
 }
 
 .point-grid li span {
@@ -246,15 +246,15 @@
 .sku.marriage .sku-kicker { color: var(--saffron); }
 
 .sku.memorial {
-  border-top: 2px solid var(--moss);
-  background: rgba(47, 74, 56, 0.28);
+  border-top: 2px solid var(--pine);
+  background: #e6e2d8;
 }
 
-.sku.memorial .sku-kicker { color: var(--moss); }
-.sku.memorial h3 { color: #efede8; }
+.sku.memorial .sku-kicker { color: var(--pine); }
+.sku.memorial h3 { color: var(--ink); }
 
 .foot.muted {
-  color: var(--ivory-dim);
+  color: var(--muted);
   max-width: 46rem;
 }
 
@@ -272,7 +272,7 @@
   flex-direction: column;
   gap: 0.15rem;
   padding: 0.7rem 0.2rem 0.75rem;
-  border-bottom: 1px solid rgba(243, 239, 226, 0.1);
+  border-bottom: 1px solid rgba(20, 22, 15, 0.1);
 }
 
 .m-grid b {
@@ -283,7 +283,7 @@
 }
 
 .m-grid span {
-  color: var(--ivory-dim);
+  color: var(--muted);
   font-size: 0.92rem;
 }
 
@@ -341,7 +341,7 @@ body.show-notes .speaker-note { display: block; }
   html, body.story-deck {
     height: auto;
     overflow: visible;
-    background: #14160f;
+    background: #f3efe2;
   }
   .grain, .orbs, .chrome, .rail, .gate, .hint { display: none !important; }
   .deck { height: auto; }
@@ -363,6 +363,6 @@ body.show-notes .speaker-note { display: block; }
     display: block;
     padding: 4rem 1rem;
     text-align: center;
-    color: #f3efe2;
+    color: #14160f;
   }
 }
