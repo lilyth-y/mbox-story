@@ -135,6 +135,24 @@
   font-style: normal;
   color: var(--persimmon);
 }
+
+.gate-inner h1.slogan {
+  font-size: clamp(1.65rem, 4.2vw, 2.6rem);
+  line-height: 1.4;
+  max-width: 16em;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 700;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.gate-inner h1.slogan + p {
+  margin-top: 1.2rem;
+  letter-spacing: 0.08em;
+}
+
+.manifesto {
   max-width: 38rem;
   border: 0;
   padding: 0;
