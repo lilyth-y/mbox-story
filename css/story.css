@@ -6,6 +6,90 @@
   text-transform: none;
 }
 
+.story-deck .lede,
+.story-deck .facts li,
+.story-deck .compare li,
+.story-deck .diff-grid p,
+.story-deck .point-grid p,
+.story-deck .sku-grid p,
+.story-deck .who-grid p,
+.story-deck .steps p,
+.story-deck .foot,
+.story-deck .manifesto p {
+  word-break: keep-all;
+  overflow-wrap: normal;
+}
+
+.story-deck .slide.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(16rem, 0.95fr);
+  gap: 2.4rem 3vw;
+  align-items: center;
+}
+
+.story-deck .slide.split .copy { min-width: 0; }
+
+.shot {
+  margin: 0;
+  position: relative;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 58vh;
+  object-fit: cover;
+  border: 1px solid rgba(230, 180, 34, 0.28);
+  background: #0a0c08;
+}
+
+.shot figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ivory-dim);
+}
+
+.sku .shot {
+  margin: 0.85rem 0 0.9rem;
+}
+
+.sku .shot img {
+  max-height: 28vh;
+}
+
+.thumbs {
+  margin-top: 1.6rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+  max-width: 46rem;
+}
+
+.thumbs img {
+  display: block;
+  width: 100%;
+  height: 7.2rem;
+  object-fit: cover;
+  border: 1px solid rgba(243, 239, 226, 0.12);
+}
+
+.gate-still {
+  width: min(42vw, 22rem);
+  margin: 1.4rem auto 0;
+  border: 1px solid rgba(230, 180, 34, 0.28);
+}
+
+.gate-still img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 28vh;
+  object-fit: cover;
+}
+
 .story-deck .slide[data-slide="how"] .display,
 .story-deck .slide[data-slide="points"] .display,
 .story-deck .slide[data-slide="who"] .display {
@@ -241,11 +325,16 @@ body.show-notes .speaker-note { display: block; }
   .compare,
   .diff-grid,
   .sku-grid,
-  .m-grid {
+  .m-grid,
+  .thumbs,
+  .story-deck .slide.split {
     grid-template-columns: 1fr;
   }
   .m-grid li:last-child { grid-column: auto; }
   .story-deck .steps .num { font-size: 1.05rem; }
+  .shot img,
+  .sku .shot img { max-height: 36vh; }
+  .gate-still { width: min(86vw, 22rem); }
 }
 
 @media print {
@@ -267,6 +356,7 @@ body.show-notes .speaker-note { display: block; }
     padding: 3rem 2.2rem;
   }
   .speaker-note { display: block; }
+  .shot img, .thumbs img, .gate-still img { max-height: none; }
   .gate-frame video { display: none; }
   .gate-frame::after {
     content: "실제 AE 샘플 — 발표 화면에서 /story 영상 슬라이드를 재생하세요.";

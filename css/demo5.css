@@ -158,14 +158,17 @@ html, body {
 .display {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(2.4rem, 5.4vw, 4.6rem);
-  line-height: 1.18;
+  font-size: clamp(2.1rem, 4.4vw, 3.6rem);
+  line-height: 1.32;
   letter-spacing: -0.02em;
-  max-width: 18ch;
+  max-width: 16em;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  line-break: strict;
 }
 
-.display.tight { max-width: 20ch; }
-.close-display { max-width: 22ch; }
+.display.tight { max-width: 18em; }
+.close-display { max-width: 16em; }
 
 .display em,
 .em-orange,
@@ -374,6 +377,11 @@ html, body {
 .gate-inner p {
   margin-top: 1rem;
   color: var(--ivory-dim);
+  max-width: 22rem;
+  margin-left: auto;
+  margin-right: auto;
+  word-break: keep-all;
+  line-height: 1.55;
 }
 
 #btn-start {
